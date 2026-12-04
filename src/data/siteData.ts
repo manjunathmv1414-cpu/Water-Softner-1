@@ -7,11 +7,14 @@ import {
   TeamMember,
   TestimonialItem,
 } from '../types';
+import heroWaterImg from '../assets/images/hero_clean_water_1795850280746.jpg';
+import serviceInstallationImg from '../assets/images/service_installation_1795850281856.jpg';
+import waterClarityImg from '../assets/images/about_water_clarity_1795850288899.jpg';
 
 export const ASSETS = {
-  heroWater: '/src/assets/images/hero_clean_water_1795850280746.jpg',
-  serviceInstallation: '/src/assets/images/service_installation_1795850281856.jpg',
-  waterClarity: '/src/assets/images/about_water_clarity_1795850288899.jpg',
+  heroWater: heroWaterImg,
+  serviceInstallation: serviceInstallationImg,
+  waterClarity: waterClarityImg,
 } as const;
 
 export const PAGE_METADATA: Record<PageId, PageMeta> = {
