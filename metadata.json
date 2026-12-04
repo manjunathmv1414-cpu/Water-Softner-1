@@ -1,0 +1,6 @@
+{
+  "name": "Water Softner",
+  "description": "Clean Water — Professional water softener installation, routine maintenance, resin media replacement, and valve or tank repairs for homes and commercial facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --ws-canvas: #EBF4DD;
+  --ws-surface: #FFFFFF;
+  --ws-surface-soft: #F5F9EE;
+  --ws-sage: #90AB8B;
+  --ws-forest: #5A7863;
+  --ws-forest-dark: #45604D;
+  --ws-teal: #3B4953;
+  --ws-teal-deep: #2A353D;
+  --ws-muted: #51626D;
+  --ws-border: rgba(59, 73, 83, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--ws-canvas);
+  color: var(--ws-teal);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Slow ambient cinema pan for video-feel hero backdrop */
+@keyframes subtleKenBurns {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.animate-hero-pan {
+  animation: subtleKenBurns 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-hero-pan-paused {
+  animation: subtleKenBurns 26s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-pan {
+    animation: none;
+  }
+}
